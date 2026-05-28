@@ -1,0 +1,48 @@
+{
+  "categories": ["F1", "Moto GP", "NBA", "Manga"],
+  "questions": [
+    {"id": 1, "categorie": "F1", "libelle": "Quel pilote a le plus de titres en F1 ?", "options": ["Schumacher", "Hamilton", "Senna", "Prost"], "bonne_reponse": "Hamilton"},
+    {"id": 2, "categorie": "F1", "libelle": "En quelle année la F1 a-t-elle été créée ?", "options": ["1946", "1950", "1955", "1960"], "bonne_reponse": "1950"},
+    {"id": 3, "categorie": "F1", "libelle": "Quel est le circuit le plus célèbre de F1 ?", "options": ["Monza", "Monaco", "Spa", "Silverstone"], "bonne_reponse": "Monaco"},
+    {"id": 4, "categorie": "F1", "libelle": "Quelle équipe utilise des moteurs Mercedes ?", "options": ["Ferrari", "Red Bull", "McLaren", "Aston Martin"], "bonne_reponse": "McLaren"},
+    {"id": 5, "categorie": "F1", "libelle": "Qui est le plus jeune champion du monde ?", "options": ["Hamilton", "Verstappen", "Vettel", "Alonso"], "bonne_reponse": "Verstappen"},
+    {"id": 6, "categorie": "F1", "libelle": "Combien de cylindres a un moteur V10 ?", "options": ["8", "10", "12", "6"], "bonne_reponse": "10"},
+    {"id": 7, "categorie": "F1", "libelle": "Quel pilote a gagné le plus de Grands Prix ?", "options": ["Schumacher", "Hamilton", "Senna", "Prost"], "bonne_reponse": "Hamilton"},
+    {"id": 8, "categorie": "F1", "libelle": "Quel est le virage célèbre de Spa ?", "options": ["Eau Rouge", "Parabolica", "130R", "Maggots"], "bonne_reponse": "Eau Rouge"},
+    {"id": 9, "categorie": "F1", "libelle": "Quel pilote a gagné Monaco 6 fois ?", "options": ["Senna", "Hamilton", "Schumacher", "Rosberg"], "bonne_reponse": "Hamilton"},
+    {"id": 10, "categorie": "F1", "libelle": "Quelle est la vitesse max d'une F1 ?", "options": ["300", "350", "370", "400"], "bonne_reponse": "370"},
+
+    {"id": 11, "categorie": "Moto GP", "libelle": "Quel pilote a le plus de titres Moto GP ?", "options": ["Rossi", "Márquez", "Agostini", "Doohan"], "bonne_reponse": "Agostini"},
+    {"id": 12, "categorie": "Moto GP", "libelle": "En quelle année la Moto GP a débuté ?", "options": ["2000", "2001", "2002", "2003"], "bonne_reponse": "2002"},
+    {"id": 13, "categorie": "Moto GP", "libelle": "Quelle marque est la plus titrée ?", "options": ["Honda", "Yamaha", "Ducati", "Suzuki"], "bonne_reponse": "Honda"},
+    {"id": 14, "categorie": "Moto GP", "libelle": "Quel pilote utilise le numéro 93 ?", "options": ["Márquez", "Lorenzo", "Rossi", "Pedrosa"], "bonne_reponse": "Márquez"},
+    {"id": 15, "categorie": "Moto GP", "libelle": "Quel est le Grand Prix d'Italie ?", "options": ["Rome", "Milan", "Mugello", "Naples"], "bonne_reponse": "Mugello"},
+    {"id": 16, "categorie": "Moto GP", "libelle": "Quel pilote français a gagné des GP ?", "options": ["Quartararo", "Zarco", "Guintoli", "De Puniet"], "bonne_reponse": "Quartararo"},
+    {"id": 17, "categorie": "Moto GP", "libelle": "Combien de titres a Márquez ?", "options": ["4", "5", "6", "7"], "bonne_reponse": "6"},
+    {"id": 18, "categorie": "Moto GP", "libelle": "Quel est le poids min d'une Moto GP ?", "options": ["140kg", "150kg", "157kg", "165kg"], "bonne_reponse": "157kg"},
+    {"id": 19, "categorie": "Moto GP", "libelle": "Quel pilote a gagné le titre 2023 ?", "options": ["Bagnaia", "Martín", "Márquez", "Quartararo"], "bonne_reponse": "Bagnaia"},
+    {"id": 20, "categorie": "Moto GP", "libelle": "Quel est le record de vitesse Moto GP ?", "options": ["340", "350", "360", "370"], "bonne_reponse": "360"},
+
+    {"id": 21, "categorie": "NBA", "libelle": "Qui a le plus de titres NBA ?", "options": ["Jordan", "Russell", "James", "Abdul-Jabbar"], "bonne_reponse": "Russell"},
+    {"id": 22, "categorie": "NBA", "libelle": "Quelle équipe a 3 titres consécutifs en 2000 ?", "options": ["Spurs", "Lakers", "Celtics", "Warriors"], "bonne_reponse": "Lakers"},
+    {"id": 23, "categorie": "NBA", "libelle": "Qui a marqué 100 points en un match ?", "options": ["Chamberlain", "Bryant", "Jordan", "James"], "bonne_reponse": "Chamberlain"},
+    {"id": 24, "categorie": "NBA", "libelle": "Qui a 6 titres avec les Bulls ?", "options": ["Pippen", "Jordan", "Rodman", "Kerr"], "bonne_reponse": "Jordan"},
+    {"id": 25, "categorie": "NBA", "libelle": "Quelle équipe a gagné 4 titres 2015-2022 ?", "options": ["Cavaliers", "Warriors", "Lakers", "Heat"], "bonne_reponse": "Warriors"},
+    {"id": 26, "categorie": "NBA", "libelle": "Qui a gagné le MVP 2023 ?", "options": ["Antetokounmpo", "Embiid", "Jokić", "Dončić"], "bonne_reponse": "Embiid"},
+    {"id": 27, "categorie": "NBA", "libelle": "Qui a le plus de points dans l'histoire ?", "options": ["James", "Abdul-Jabbar", "Malone", "Bryant"], "bonne_reponse": "James"},
+    {"id": 28, "categorie": "NBA", "libelle": "En quelle année les Bulls 1er titre ?", "options": ["1990", "1991", "1992", "1993"], "bonne_reponse": "1991"},
+    {"id": 29, "categorie": "NBA", "libelle": "Qui a le plus de MVP ?", "options": ["Jordan", "James", "Abdul-Jabbar", "Russell"], "bonne_reponse": "Abdul-Jabbar"},
+    {"id": 30, "categorie": "NBA", "libelle": "Qui a gagné le titre 2023 ?", "options": ["Celtics", "Nuggets", "Heat", "Lakers"], "bonne_reponse": "Nuggets"},
+
+    {"id": 31, "categorie": "Manga", "libelle": "Dans Naruto, nom du démon à 9 queues ?", "options": ["Kurama", "Gyuki", "Shukaku", "Matatabi"], "bonne_reponse": "Kurama"},
+    {"id": 32, "categorie": "Manga", "libelle": "Rêve de Luffy dans One Piece ?", "options": ["Épéiste", "One Piece", "Roi des Pirates", "Fruit Gum-Gum"], "bonne_reponse": "Roi des Pirates"},
+    {"id": 33, "categorie": "Manga", "libelle": "Combien d'étoiles boule de cristal DBZ ?", "options": ["1", "4", "7", "2"], "bonne_reponse": "4"},
+    {"id": 34, "categorie": "Manga", "libelle": "Comment Light tue dans Death Note ?", "options": ["Couteau", "Pistolet", "Death Note", "Poison"], "bonne_reponse": "Death Note"},
+    {"id": 35, "categorie": "Manga", "libelle": "Nom du mur extérieur dans AOT ?", "options": ["Maria", "Rose", "Sina", "Orvud"], "bonne_reponse": "Maria"},
+    {"id": 36, "categorie": "Manga", "libelle": "Nom de l'épée de Tanjiro ?", "options": ["Nichirin", "Katana", "Sabre", "Murata"], "bonne_reponse": "Nichirin"},
+    {"id": 37, "categorie": "Manga", "libelle": "Héros numéro 1 dans MHA ?", "options": ["All Might", "Endeavor", "Deku", "Bakugo"], "bonne_reponse": "All Might"},
+    {"id": 38, "categorie": "Manga", "libelle": "Attaque de Gojo dans JJK ?", "options": ["Purple", "Red", "Blue", "Infinite"], "bonne_reponse": "Purple"},
+    {"id": 39, "categorie": "Manga", "libelle": "Leader du Toman dans Tokyo Revengers ?", "options": ["Mikey", "Draken", "Takemichi", "Baji"], "bonne_reponse": "Mikey"},
+    {"id": 40, "categorie": "Manga", "libelle": "Pouvoir de Gon dans HxH ?", "options": ["Enhancement", "Transmutation", "Emission", "Manipulation"], "bonne_reponse": "Enhancement"}
+  ]
+}
